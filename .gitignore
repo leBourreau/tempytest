@@ -1,0 +1,54 @@
+# Dossiers de build (ancrés à la racine du projet)
+/build/
+/build-*/
+/out/
+.vs/
+.vscode/
+.idea/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+CMakeUserPresets.json
+
+# Objets, bibliothèques et exécutables compilés
+*.d
+*.slo
+*.lo
+*.o
+*.obj
+*.gch
+*.pch
+*.ilk
+*.pdb
+*.exp
+*.so
+*.so.*
+*.dylib
+*.dll
+*.lai
+*.la
+*.a
+*.lib
+*.exe
+*.out
+*.app
+*.dwo
+
+# Temporaires
+*.tmp
+*.log
+*.bak
+*.swp
+Testing/
+.cache/
+
+# vcpkg
+vcpkg_installed/
+
+# Shaders compilés (regénérés par CMake)
+shaders_out/*
